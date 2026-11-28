@@ -6,6 +6,10 @@ An open, daily Markdown list of roles from the public employer-job index behind 
 
 [Search jobs online](https://joboffermaster.com/open-jobs) · [How JobOfferMaster handles your data](https://joboffermaster.com/trust)
 
+## Initial full list
+
+[Initial full list — November 27, 2026](snapshots/initial-2026-11-27.md) preserves the original 308,652-job export. This archive stays unchanged. The current daily files remain full snapshots until the daily-additions publisher is deployed.
+
 <!-- MASTERJOB:START -->
 
 ## [Latest open jobs — 2026-11-27](jobs/2026-11-27.md)

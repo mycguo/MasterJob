@@ -12,14 +12,15 @@ An open, daily Markdown list of roles from the public employer-job index behind 
 
 <!-- MASTERJOB:START -->
 
-## [Latest additions — 2026-11-28](jobs/2026-11-28.md)
+## [Latest additions — 2026-11-29](jobs/2026-11-29.md)
 
-5,352 jobs first added on this Pacific calendar date.
+302 jobs first added on this Pacific calendar date.
 
 The [initial full list](snapshots/initial-2026-11-27.md) is archived separately. Daily files contain only jobs first added on their named date, including same-day additions already present in that initial list.
 
 ## Daily additions
 
+- [2026-11-29](jobs/2026-11-29.md)
 - [2026-11-28](jobs/2026-11-28.md)
 - [2026-11-27](jobs/2026-11-27.md)
 

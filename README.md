@@ -32,7 +32,5 @@ The [initial full list](snapshots/initial-2026-11-27.md) is archived separately.
 - Daily lists retain additions that an employer subsequently closes. Collection coverage varies; follow the application link to confirm availability.
 - Added dates use America/Los_Angeles. Posting dates use the stored UTC source date; an update date can be used when that is all the source provides.
 - Large files may require GitHub’s **Raw** view or a download to read every row. No ranking or silent row limit is applied.
-- Only public job-listing fields are published. Applicant profiles, resumes, contacts, saved applications and other account data are excluded.
-- Follow the employer’s application link to confirm the details and apply. Saving a role or using autofill does not submit an application.
 
 This repository publishes listing metadata and links, not employer job descriptions. Source material remains with its respective owners.
